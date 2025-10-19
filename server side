@@ -1,0 +1,608 @@
+local ScreenGui = Instance.new("ScreenGui")
+local Frame = Instance.new("Frame")
+local TextBox = Instance.new("TextBox")
+local TextLabel = Instance.new("TextLabel")
+local EPIC = Instance.new("ImageLabel")
+local TextLabel_2 = Instance.new("TextLabel")
+local Frame2 = Instance.new("Frame")
+local TextBox_2 = Instance.new("TextBox")
+local enter = Instance.new("TextButton")
+local UICorner = Instance.new("UICorner")
+local Frame_2 = Instance.new("Frame")
+local TextButton = Instance.new("TextButton")
+local ImageLabel = Instance.new("ImageLabel")
+local TextLabel_3 = Instance.new("TextLabel")
+
+--Properties:
+
+ScreenGui.Parent = game.Players.LocalPlayer:WaitForChild("PlayerGui")
+ScreenGui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+
+Frame.Parent = ScreenGui
+Frame.BackgroundColor3 = Color3.fromRGB(147, 147, 147)
+Frame.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Frame.BorderSizePixel = 0
+Frame.Position = UDim2.new(0.453313977, 0, 0.0882352963, 0)
+Frame.Size = UDim2.new(0, 1004, 0, 704)
+
+TextBox.Parent = Frame
+TextBox.BackgroundColor3 = Color3.fromRGB(126, 126, 126)
+TextBox.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextBox.BorderSizePixel = 0
+TextBox.Position = UDim2.new(0.056811817, 0, 0.0951704532, 0)
+TextBox.Size = UDim2.new(0, 889, 0, 503)
+TextBox.Font = Enum.Font.SourceSans
+TextBox.Text = ""
+TextBox.TextColor3 = Color3.fromRGB(0, 0, 0)
+TextBox.TextSize = 14.000
+
+TextLabel.Parent = Frame
+TextLabel.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextLabel.BorderSizePixel = 0
+TextLabel.Position = UDim2.new(-0.963978529, 0, 1.328125, 0)
+TextLabel.Size = UDim2.new(0, -14, 0, 36)
+TextLabel.Font = Enum.Font.SourceSans
+TextLabel.Text = ""
+TextLabel.TextColor3 = Color3.fromRGB(0, 0, 0)
+TextLabel.TextSize = 18.000
+TextLabel.TextWrapped = true
+
+EPIC.Name = "EPIC"
+EPIC.Parent = TextLabel
+EPIC.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+EPIC.BorderColor3 = Color3.fromRGB(0, 0, 0)
+EPIC.BorderSizePixel = 0
+EPIC.Position = UDim2.new(693, 0, -28.5555553, 0)
+EPIC.Size = UDim2.new(0, 148, 0, 146)
+EPIC.Image = "rbxassetid://130478669232170"
+EPIC.ImageColor3 = Color3.fromRGB(221, 221, 221)
+
+TextLabel_2.Parent = Frame
+TextLabel_2.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel_2.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextLabel_2.BorderSizePixel = 0
+TextLabel_2.Size = UDim2.new(0, 979, 0, 36)
+TextLabel_2.Font = Enum.Font.SourceSans
+TextLabel_2.Text = "is this server side good or nah the gui look bads but who cares "
+TextLabel_2.TextColor3 = Color3.fromRGB(0, 0, 0)
+TextLabel_2.TextSize = 18.000
+TextLabel_2.TextWrapped = true
+
+Frame2.Name = "Frame2"
+Frame2.Parent = Frame
+Frame2.BackgroundColor3 = Color3.fromRGB(36, 36, 36)
+Frame2.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Frame2.BorderSizePixel = 0
+Frame2.Position = UDim2.new(0.551882446, 0, 0.460159361, 0)
+Frame2.Size = UDim2.new(0, 429, 0, 240)
+Frame2.Visible = false
+
+TextBox_2.Parent = Frame2
+TextBox_2.BackgroundColor3 = Color3.fromRGB(68, 68, 68)
+TextBox_2.BorderColor3 = Color3.fromRGB(156, 156, 156)
+TextBox_2.BorderSizePixel = 4
+TextBox_2.Position = UDim2.new(0.00699300691, 0, 0, 0)
+TextBox_2.Size = UDim2.new(0, 423, 0, 153)
+TextBox_2.Font = Enum.Font.SourceSans
+TextBox_2.Text = ""
+TextBox_2.TextColor3 = Color3.fromRGB(0, 0, 0)
+TextBox_2.TextSize = 20.000
+TextBox_2.TextXAlignment = Enum.TextXAlignment.Left
+TextBox_2.TextYAlignment = Enum.TextYAlignment.Top
+
+enter.Name = "enter"
+enter.Parent = Frame
+enter.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+enter.BorderColor3 = Color3.fromRGB(0, 0, 0)
+enter.BorderSizePixel = 0
+enter.Position = UDim2.new(0.0816159174, 0, 0.810132623, 0)
+enter.Size = UDim2.new(0, 200, 0, 50)
+enter.Font = Enum.Font.FredokaOne
+enter.Text = "Execute"
+enter.TextColor3 = Color3.fromRGB(0, 0, 0)
+enter.TextSize = 45.000
+
+UICorner.Parent = enter
+
+Frame_2.Parent = Frame
+Frame_2.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Frame_2.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Frame_2.BorderSizePixel = 0
+Frame_2.Position = UDim2.new(0.0135322968, 0, 0.082386367, 0)
+Frame_2.Size = UDim2.new(0, 966, 0, 628)
+
+TextButton.Parent = Frame_2
+TextButton.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+TextButton.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextButton.BorderSizePixel = 0
+TextButton.Position = UDim2.new(0.164559945, 0, 0.235313147, 0)
+TextButton.Size = UDim2.new(0, 615, 0, 138)
+TextButton.Font = Enum.Font.Unknown
+TextButton.Text = "check for backdoor"
+TextButton.TextColor3 = Color3.fromRGB(0, 0, 0)
+TextButton.TextScaled = true
+TextButton.TextSize = 14.000
+TextButton.TextWrapped = true
+
+ImageLabel.Parent = Frame
+ImageLabel.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+ImageLabel.BorderColor3 = Color3.fromRGB(0, 0, 0)
+ImageLabel.BorderSizePixel = 0
+ImageLabel.Position = UDim2.new(0.900398433, 0, 0.857954562, 0)
+ImageLabel.Size = UDim2.new(0, 100, 0, 100)
+ImageLabel.Image = "rbxassetid://120426344289056"
+
+TextLabel_3.Parent = Frame
+TextLabel_3.BackgroundColor3 = Color3.fromRGB(147, 147, 147)
+TextLabel_3.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextLabel_3.BorderSizePixel = 0
+TextLabel_3.Position = UDim2.new(-0.690239072, 0, 1.24431813, 0)
+TextLabel_3.Size = UDim2.new(0, 400, 0, 50)
+TextLabel_3.Font = Enum.Font.SourceSans
+TextLabel_3.Text = "credits to scythekidd and a friend ft00ls9"
+TextLabel_3.TextColor3 = Color3.fromRGB(0, 0, 0)
+TextLabel_3.TextSize = 19.000
+TextLabel_3.TextWrapped = true
+
+-- Scripts:
+
+local function XVMC_fake_script() -- Frame.LocalScript 
+	local script = Instance.new('LocalScript', Frame)
+
+	
+end
+coroutine.wrap(XVMC_fake_script)()
+local function GFZJAUG_fake_script() -- Frame.LocalScript 
+	local script = Instance.new('LocalScript', Frame)
+
+	function dragify(Main)
+		dragToggle = nil
+		dragSpeed = 0.95 -- You can edit this.
+		dragInput = nil
+		dragStart = nil
+		dragPos = nil
+	
+		function updateInput(input)
+			Delta = input.Position - dragStart
+			Position = UDim2.new(startPos.X.Scale, startPos.X.Offset + Delta.X, startPos.Y.Scale, startPos.Y.Offset + Delta.Y)
+			game:GetService("TweenService"):Create(Main, TweenInfo.new(.25), {Position = Position}):Play()
+		end
+	
+		Main.InputBegan:Connect(function(input)
+			if (input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch) then
+				dragToggle = true
+				dragStart = input.Position
+				startPos = Main.Position
+				input.Changed:Connect(function()
+					if (input.UserInputState == Enum.UserInputState.End) then
+						dragToggle = false
+					end
+				end)
+			end
+		end)
+	
+		Main.InputChanged:Connect(function(input)
+			if (input.UserInputType == Enum.UserInputType.MouseMovement or input.UserInputType == Enum.UserInputType.Touch) then
+				dragInput = input
+			end
+		end)
+	
+		game:GetService("UserInputService").InputChanged:Connect(function(input)
+			if (input == dragInput and dragToggle) then
+				updateInput(input)
+			end
+		end)
+	end
+	
+	dragify(script.Parent)
+end
+coroutine.wrap(GFZJAUG_fake_script)()
+local function IEUW_fake_script() -- TextBox.LocalScript 
+	local script = Instance.new('LocalScript', TextBox)
+
+	local button = script.Parent
+	local screenGui = button:FindFirstAncestorOfClass("ScreenGui")
+	local frame1 = screenGui:WaitForChild("frame1")
+	
+	-- Make sure it's hidden at start
+	frame1.Visible = false
+	
+	button.MouseButton1Click:Connect(function()
+		print("Button clicked") -- For debug
+		frame1.Visible = not frame1.Visible
+	end)
+	
+end
+coroutine.wrap(IEUW_fake_script)()
+local function ZVHPQTC_fake_script() -- Frame.LocalScript 
+	local script = Instance.new('LocalScript', Frame)
+
+	local UIS = game:GetService("UserInputService")
+	local frame = script.Parent
+	
+	local dragToggle = nil
+	local dragSpeed = 0.25
+	local dragStart = nil
+	local startPos = nil
+	
+	local function updateInput(input)
+		local delta = input.Position - dragStart
+		local position = UDim2.new(startPos.X.Scale,startPos.X.Offset + delta.X, startPos.Y.Scale, startPos.Y.Offset + delta.Y)
+		game:GetService("TweenService"):Create(frame, TweenInfo.new(dragSpeed), {Position = position}):Play()
+	end
+	
+	frame.InputBegan:Connect(function(input)
+		if (input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch) then
+			dragToggle = true
+			dragStart = input.Position
+			startPos = frame.Position
+			input.Changed:Connect(function()
+				if input.UserInputState == Enum.UserInputState.End then
+					dragToggle = false
+				end
+			end)
+		end
+	end)
+	
+	UIS.InputChanged:Connect(function(input)
+		if input.UserInputType == Enum.UserInputType.MouseMovement or input.UserInputType == Enum.UserInputType.Touch then
+			if dragToggle then
+				updateInput(input)
+			end
+		end
+	end)
+end
+coroutine.wrap(ZVHPQTC_fake_script)()
+local function MHKGP_fake_script() -- EPIC.LocalScript 
+	local script = Instance.new('LocalScript', EPIC)
+
+	wait(3)
+	local TweenService = game:GetService("TweenService")
+	local iL = script.Parent
+	local angelo = 5
+	local tmp = 1.4
+	
+	while true do
+		local tweendireita = TweenService:Create(iL, TweenInfo.new(tmp, Enum.EasingStyle.Sine, Enum.EasingDirection.InOut), {
+			Rotation = angelo
+		})
+		tweendireita:Play()
+		tweendireita.Completed:Wait()
+		local tweenesquerda = TweenService:Create(iL, TweenInfo.new(tmp, Enum.EasingStyle.Sine, Enum.EasingDirection.InOut), {
+			Rotation = -angelo
+		})
+		tweenesquerda:Play()
+		tweenesquerda.Completed:Wait()
+	end
+end
+coroutine.wrap(MHKGP_fake_script)()
+local function TROKM_fake_script() -- EPIC.LocalScript 
+	local script = Instance.new('LocalScript', EPIC)
+
+	local screenGui = script.Parent
+	local epic = screenGui:WaitForChild("bean")
+	
+	local TweenService = game:GetService("TweenService")
+	
+	-- Set the anchor point to center the UI element automatically
+	epic.AnchorPoint = Vector2.new(0.5, 0.5)
+	
+	-- Center of the screen
+	local centerPos = UDim2.new(0.5, 0, 0.5, 0)
+	
+	-- Bottom-left (just off screen)
+	local bottomLeftPos = UDim2.new(0, epic.Size.X.Offset / 2, 1, -epic.Size.Y.Offset / 2)
+	
+	-- Tween settings
+	local tweenInfo = TweenInfo.new(1.5, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
+	
+	local tweenCenter = TweenService:Create(epic, tweenInfo, {Position = centerPos})
+	local tweenBottomLeft = TweenService:Create(epic, tweenInfo, {Position = bottomLeftPos})
+	
+	local function moveSmooth()
+		tweenCenter:Play()
+		tweenCenter.Completed:Wait()
+		tweenBottomLeft:Play()
+	end
+	
+	-- Run on startup
+	moveSmooth()
+	
+end
+coroutine.wrap(TROKM_fake_script)()
+local function NDQMVL_fake_script() -- EPIC.LocalScript 
+	local script = Instance.new('LocalScript', EPIC)
+
+	local screenGui = script.Parent
+	local imageLabel = screenGui:WaitForChild("epic") -- assuming the ImageLabel is named "epic"
+	
+	local TweenService = game:GetService("TweenService")
+	
+	-- Make sure it's anchored by its center for consistent movement
+	imageLabel.AnchorPoint = Vector2.new(0.5, 0.5)
+	
+	-- Set starting position (e.g., center of the screen)
+	imageLabel.Position = UDim2.new(0.5, 0, 0.5, 0)
+	
+	-- Wait a frame to ensure AbsoluteSize is ready
+	game:GetService("RunService").RenderStepped:Wait()
+	
+	-- Target position: bottom-left corner (accounting for AnchorPoint)
+	local targetPosition = UDim2.new(0, imageLabel.Size.X.Offset / 2, 1, -imageLabel.Size.Y.Offset / 2)
+	
+	-- Tween info: 1.5 seconds, smooth easing
+	local tweenInfo = TweenInfo.new(1.5, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
+	
+	-- Create and play tween
+	local moveTween = TweenService:Create(imageLabel, tweenInfo, {Position = targetPosition})
+	moveTween:Play()
+	
+end
+coroutine.wrap(NDQMVL_fake_script)()
+local function QNOZXY_fake_script() -- EPIC.LocalScript 
+	local script = Instance.new('LocalScript', EPIC)
+
+	local screenGui = script.Parent
+	local imageLabel = screenGui:WaitForChild("epic") -- Replace "epic" with your image label name
+	
+	local TweenService = game:GetService("TweenService")
+	local RunService = game:GetService("RunService")
+	
+	-- Set anchor to center of image (important!)
+	imageLabel.AnchorPoint = Vector2.new(0.5, 0.5)
+	
+	-- Start from center
+	imageLabel.Position = UDim2.new(0.5, 0, 0.5, 0)
+	
+	-- Wait a few frames to ensure size is ready
+	for i = 1, 3 do RunService.RenderStepped:Wait() end
+	
+	-- Get the current size in pixels (handles scale-based sizing)
+	local absSize = imageLabel.AbsoluteSize
+	
+	-- Calculate bottom-left position with center anchor point
+	local bottomLeft = UDim2.new(0, absSize.X / 2, 1, -absSize.Y / 2)
+	
+	-- Tween info
+	local tweenInfo = TweenInfo.new(1.5, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
+	
+	-- Create and play tween
+	local tween = TweenService:Create(imageLabel, tweenInfo, {Position = bottomLeft})
+	tween:Play()
+	
+end
+coroutine.wrap(QNOZXY_fake_script)()
+local function HBXWNTM_fake_script() -- EPIC.LocalScript 
+	local script = Instance.new('LocalScript', EPIC)
+
+	wait(3)
+	local TweenService = game:GetService("TweenService")
+	local iL = script.Parent
+	local angelo = 5
+	local tmp = 1.4
+	
+	while true do
+		local tweendireita = TweenService:Create(iL, TweenInfo.new(tmp, Enum.EasingStyle.Sine, Enum.EasingDirection.InOut), {
+			Rotation = angelo
+		})
+		tweendireita:Play()
+		tweendireita.Completed:Wait()
+		local tweenesquerda = TweenService:Create(iL, TweenInfo.new(tmp, Enum.EasingStyle.Sine, Enum.EasingDirection.InOut), {
+			Rotation = -angelo
+		})
+		tweenesquerda:Play()
+		tweenesquerda.Completed:Wait()
+	end
+end
+coroutine.wrap(HBXWNTM_fake_script)()
+local function UPZRR_fake_script() -- EPIC.LocalScript 
+	local script = Instance.new('LocalScript', EPIC)
+
+	local TweenService = game:GetService("TweenService")
+	
+	local imageLabel = script.Parent  -- Assumes the script is inside the ImageLabel
+	
+	-- Define the target position (bottom-left corner of the screen)
+	local targetPosition = UDim2.new(0, 0, 1, -imageLabel.Size.Y.Offset)  -- Aligns bottom-left of ImageLabel to screen's bottom-left
+	
+	-- Animation settings
+	local tweenInfo = TweenInfo.new(
+		1,  -- Duration (seconds)
+		Enum.EasingStyle.Sine,  -- Smooth easing
+		Enum.EasingDirection.Out,  -- Eases out for a natural stop
+		0,  -- Repeat count (0 = play once)
+		false  -- Don't reverse
+	)
+	
+	-- Create and play the tween to move to the bottom-left corner
+	local tween = TweenService:Create(imageLabel, tweenInfo, {Position = targetPosition})
+	tween:Play()
+end
+coroutine.wrap(UPZRR_fake_script)()
+local function KSKFBV_fake_script() -- EPIC.Script 
+	local script = Instance.new('Script', EPIC)
+
+	local RunService = game:GetService("RunService")
+	
+	local imageLabel = script.Parent  -- Assumes script is under the ImageLabel
+	
+	-- Ensure the AnchorPoint is centered for proper rotation
+	imageLabel.AnchorPoint = Vector2.new(0.5, 0.5)
+	
+	local maxAngle = 45  -- Half of 90 degrees (swing from -45 to +45)
+	local frequency = 0.5  -- Slower rotation speed
+	local timeElapsed = 0
+	
+	RunService.Heartbeat:Connect(function(deltaTime)
+		timeElapsed += deltaTime
+		-- Calculate rotation angle using sine wave (oscillates between -maxAngle and +maxAngle)
+		local angle = math.sin(timeElapsed * frequency * 2 * math.pi) * maxAngle
+		-- Apply rotation
+		imageLabel.Rotation = angle
+	end)
+end
+coroutine.wrap(KSKFBV_fake_script)()
+local function FXEDVZ_fake_script() -- Frame2.LocalScript 
+	local script = Instance.new('LocalScript', Frame2)
+
+	local UIS = game:GetService("UserInputService")
+	local frame = script.Parent
+	
+	local dragToggle = nil
+	local dragSpeed = 0.25
+	local dragStart = nil
+	local startPos = nil
+	
+	local function updateInput(input)
+		local delta = input.Position - dragStart
+		local position = UDim2.new(startPos.X.Scale,startPos.X.Offset + delta.X, startPos.Y.Scale, startPos.Y.Offset + delta.Y)
+		game:GetService("TweenService"):Create(frame, TweenInfo.new(dragSpeed), {Position = position}):Play()
+	end
+	
+	frame.InputBegan:Connect(function(input)
+		if (input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch) then
+			dragToggle = true
+			dragStart = input.Position
+			startPos = frame.Position
+			input.Changed:Connect(function()
+				if input.UserInputState == Enum.UserInputState.End then
+					dragToggle = false
+				end
+			end)
+		end
+	end)
+	
+	UIS.InputChanged:Connect(function(input)
+		if input.UserInputType == Enum.UserInputType.MouseMovement or input.UserInputType == Enum.UserInputType.Touch then
+			if dragToggle then
+				updateInput(input)
+			end
+		end
+	end)
+end
+coroutine.wrap(FXEDVZ_fake_script)()
+local function ABBS_fake_script() -- enter.LocalScript 
+	local script = Instance.new('LocalScript', enter)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		local code = script.Parent.Parent.TextBox.Text
+	
+		if game.ReplicatedStorage:FindFirstChild("RemoteEvent") then
+			game.ReplicatedStorage.RemoteEvent:FireServer(code)
+	
+		elseif game.Workspace:FindFirstChild("RemoteEvent") then
+			game.Workspace.RemoteEvent:FireServer(code)
+	 
+		elseif game.ServerScriptService:FindFirstChild("RemoteEvent") then
+			game.ReplicatedStorage.RemoteEvent:FireServer(code)
+	
+		else
+			print("Backdoor não encontrado!")
+		end
+	end)
+end
+coroutine.wrap(ABBS_fake_script)()
+local function DUKFJ_fake_script() -- TextButton.LocalScript 
+	local script = Instance.new('LocalScript', TextButton)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		local susNames = {"remoteevent","RemoteEvent", "backdoor", "exploit", "admin", "re", "cmd", "script"}
+		local backdoorParents = {game.ReplicatedStorage,game.ServerScriptService,game.ServerStorage,} 
+		local foundBackdoors = false
+	
+		local function issuspicious(name)
+			name = name:lower()
+			for _, sus in pairs(susNames) do
+				if string.find(name, sus) then
+					return true
+				end
+			end
+			return false
+		end
+	
+		local function printprogress(msg, times, delayTime)
+			for i = 1, times do
+				print(msg)
+				task.wait(delayTime)
+			end
+		end
+	
+		print("[Backdoor Scanner] v1 fully working ✅")
+		printprogress("--backdoor scanning--", 20, 0.05)
+	
+		print("[Backdoor Scanner] Starting deep scan...")
+		for percent = 0, 100, 5 do
+			print(string.format("[Backdoor Scanner] Getting backdoor %d%% ..", percent))
+			task.wait(0.1)
+		end
+		for _, parent in pairs(backdoorParents) do
+			for _, obj in pairs(parent:GetDescendants()) do
+				if (obj:IsA("RemoteEvent") or obj:IsA("BindableEvent")) and issuspicious(obj.Name) then
+					foundBackdoors = true
+					task.wait(0.2)
+				end
+			end
+		end
+		for _, obj in pairs(game:GetDescendants()) do
+			if (obj:IsA("RemoteEvent") or obj:IsA("BindableEvent")) and issuspicious(obj.Name) then
+				foundBackdoors = true
+				script.Parent.Text = "found backdoor gui open"
+				script.Parent.Parent.Visible = false
+				script.Parent.Parent.Parent.guinamehere.Visible = true
+				print("[Backdoor Scanner] Backdoor exist: " .. obj:GetFullName())
+				task.wait(0.2)
+			end
+		end
+	
+		if not foundBackdoors then
+			print("[Backdoor Scanner] Backdoor does not exist in this game womp womp")
+		end
+	end)
+end
+coroutine.wrap(DUKFJ_fake_script)()
+local function ZZKQWSK_fake_script() -- Frame_2.LocalScript 
+	local script = Instance.new('LocalScript', Frame_2)
+
+	local player = game.Players.LocalPlayer
+	local mouse = player:GetMouse()
+	
+	mouse.Button1Down:Connect(function()
+		script.Parent.Holding.Value = true
+	end)
+	
+	mouse.Button1Up:Connect(function()
+		script.Parent.Holding.Value = false
+	end)
+	
+	mouse.Move:Connect(function()
+		if script.Parent.Holding.Value == true then
+			script.Parent.Frame.Position = UDim2.new(0,mouse.X,0,mouse.Y)
+		end
+	end)
+	
+end
+coroutine.wrap(ZZKQWSK_fake_script)()
+local function OJYUJ_fake_script() -- TextLabel_3.Script 
+	local script = Instance.new('Script', TextLabel_3)
+
+	local RunService = game:GetService("RunService")
+	
+	local textLabel = script.Parent  -- Assumes script is under the TextLabel
+	
+	-- Ensure the AnchorPoint is centered for proper rotation
+	textLabel.AnchorPoint = Vector2.new(0.5, 0.5)
+	
+	local maxAngle = 45  -- Half of 90 degrees (swing from -45 to +45)
+	local frequency = 0.5  -- Slower rotation speed
+	local timeElapsed = 0
+	
+	RunService.Heartbeat:Connect(function(deltaTime)
+		timeElapsed += deltaTime
+		-- Calculate rotation angle using sine wave (oscillates between -maxAngle and +maxAngle)
+		local angle = math.sin(timeElapsed * frequency * 2 * math.pi) * maxAngle
+		-- Apply rotation
+		textLabel.Rotation = angle
+	end)
+end
+coroutine.wrap(OJYUJ_fake_script)()
